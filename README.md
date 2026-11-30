@@ -27,9 +27,30 @@ The task involves a four-class classification problem, with `price_tier` as the 
 - LightGBM
 - Random Forest
 
-## Model Performance
+## Model Experiments and Evaluation
 
-**Kaggle Leaderboard Macro F1-score: 0.70021**
+The project explored multiple classification algorithms and feature-engineering approaches, evaluated using Macro F1-score on a validation dataset.
+
+| Model | Validation Macro F1 |
+|---|---:|
+| Logistic Regression | 0.323179 |
+| Random Forest | 0.507615 |
+| CatBoost | 0.736317 |
+| LightGBM | 0.726340 |
+| Feature-engineered CatBoost | 0.732901 |
+| Hyperparameter-tuned CatBoost | 0.694606 |
+
+### Key Findings
+- CatBoost achieved the highest validation Macro F1-score of 0.736317 among the evaluated experiments.
+- LightGBM achieved a validation Macro F1-score of 0.726340.
+- Feature-engineered CatBoost achieved 0.732901.
+- Hyperparameter tuning did not improve upon the original CatBoost validation performance.
+
+### Competition Result
+
+**Final Kaggle leaderboard Macro F1-score: 0.70021**
+
+The leaderboard score and validation scores represent different evaluation datasets and should be interpreted separately.
 
 The project involved iterative experimentation and model evaluation across four milestones.
 
