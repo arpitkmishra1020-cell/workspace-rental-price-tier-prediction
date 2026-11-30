@@ -40,6 +40,12 @@ The project explored multiple classification algorithms and feature-engineering 
 | Feature-engineered CatBoost | 0.732901 |
 | Hyperparameter-tuned CatBoost | 0.694606 |
 
+### Validation Model Comparison
+
+The following chart compares the validation Macro F1 scores of the three baseline models.
+
+![Model Comparison](results/model_comparison.png)
+
 ### Key Findings
 - CatBoost achieved the highest validation Macro F1-score of 0.736317 among the evaluated experiments.
 - LightGBM achieved a validation Macro F1-score of 0.726340.
