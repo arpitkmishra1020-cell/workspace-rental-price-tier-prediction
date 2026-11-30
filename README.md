@@ -23,7 +23,6 @@ The task involves a four-class classification problem, with `price_tier` as the 
 - Pandas and NumPy
 - Scikit-learn
 - CatBoost
-- XGBoost
 - LightGBM
 - Random Forest
 
